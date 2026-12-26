@@ -1,0 +1,10 @@
+{
+  "competitions": [
+    {
+      "id": "idm2-cup-2026",
+      "name": "IDM2 CUP",
+      "branch": "comp/idm2-cup-2026",
+      "status": "Active"
+    }
+  ]
+}
