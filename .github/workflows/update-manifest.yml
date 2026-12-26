@@ -1,0 +1,74 @@
+name: Update manifest
+
+on:
+  push:
+    branches:
+      - 'comp/**'
+    paths-ignore:
+      - 'manifest.json'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: manifest-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Generate manifest.json
+        shell: bash
+        run: |
+          set -euo pipefail
+          : > /tmp/files.tsv
+          while IFS= read -r -d '' f; do
+            p="${f#./}"
+            h="$(sha1sum "$f" | cut -d' ' -f1)"
+            s="$(stat -c%s "$f")"
+            printf '%s\t%s\t%s\n' "$p" "$h" "$s" >> /tmp/files.tsv
+          done < <(find . -mindepth 2 -type f \
+            -not -path './.git/*' \
+            -not -path './.github/*' \
+            -not -path './manifest.json' \
+            -print0 | LC_ALL=C sort -z)
+
+          jq -R -s '
+            {
+              generated_at: (now | todate),
+              files: [
+                split("\n")[] | select(length > 0) | split("\t") |
+                {
+                  path: .[0],
+                  sha1: .[1],
+                  size: (.[2] | tonumber),
+                  type: (if (.[0] | ascii_downcase | endswith(".pnt"))
+                         then "optional_livery" else "mandatory" end)
+                }
+              ]
+            }' /tmp/files.tsv > manifest.json
+
+      - name: Commit and push manifest.json
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # generated_at selalu berubah, jadi bandingkan hanya daftar file
+          if git cat-file -e HEAD:manifest.json 2>/dev/null; then
+            old="$(git show HEAD:manifest.json | jq -c '.files')"
+            new="$(jq -c '.files' manifest.json)"
+            if [ "$old" = "$new" ]; then
+              echo "Manifest tidak berubah."
+              exit 0
+            fi
+          fi
+          git add manifest.json
+          git commit -m "chore: update manifest.json [skip ci]"
+          git push origin "HEAD:${{ github.ref_name }}"
