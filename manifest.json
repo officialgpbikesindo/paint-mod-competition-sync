@@ -1,4 +1,11 @@
 {
-  "generated_at": "2026-12-26T11:13:42Z",
-  "files": []
+  "generated_at": "2026-12-26T11:22:49Z",
+  "files": [
+    {
+      "path": "bikes/IDM2_Kalex/paints/ferozz.pnt",
+      "sha1": "c8791a87ca482c8dcc3f9b181e196e13d7b7baa4",
+      "size": 10954322,
+      "type": "optional_livery"
+    }
+  ]
 }
