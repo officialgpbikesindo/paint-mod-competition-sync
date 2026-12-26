@@ -1,11 +1,15 @@
 name: Update manifest
 
+# Tanpa filter paths: workflow dengan filter paths dilewati GitHub jika push tidak mengubah file
+# (misalnya branch kompetisi baru yang isinya masih sama dengan main).
+# Tidak ada loop: push manifest.json oleh bot memakai GITHUB_TOKEN, dan GitHub tidak memicu
+# workflow dari push GITHUB_TOKEN. Pesan commit bot juga memuat [skip ci].
 on:
   push:
     branches:
       - 'comp/**'
-    paths-ignore:
-      - 'manifest.json'
+  # Jalankan manual: tab Actions > Update manifest > Run workflow > pilih branch comp/...
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -16,6 +20,7 @@ concurrency:
 
 jobs:
   manifest:
+    if: startsWith(github.ref_name, 'comp/')
     runs-on: ubuntu-latest
     steps:
       - name: Checkout branch
