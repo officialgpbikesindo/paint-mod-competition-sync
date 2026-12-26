@@ -1,10 +1,238 @@
 {
-  "generated_at": "2026-12-26T11:22:49Z",
+  "generated_at": "2026-12-26T11:42:51Z",
   "files": [
+    {
+      "path": "bikes/IDM2_Boscoscuro/paints/71)Simone Ghilardini.pnt",
+      "sha1": "a72426de4302659e8944e31f5cd801763213d026",
+      "size": 11703833,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Boscoscuro/paints/Blu Cru Pramac Yamaha #39.pnt",
+      "sha1": "9c321f99454f324e840cce61ddfcb8afcdae9fa6",
+      "size": 15583857,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Boscoscuro/paints/Blu Cru Pramac Yamaha #60.pnt",
+      "sha1": "b2294eaa0fd0b641b84b2c237dbe4bffaf4c4938",
+      "size": 15557895,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Boscoscuro/paints/HP Tuenti SpeedUp Agatino.pnt",
+      "sha1": "0095666f6410d7ee288bab1886cbaef8113f8818",
+      "size": 8703101,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Boscoscuro/paints/Pramac #29.pnt",
+      "sha1": "d4191daecc19b0edd7006065d9ed9f709540d137",
+      "size": 5174465,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/#84 - QJMOTOR.pnt",
+      "sha1": "dd689fd3244935184a94b4d6ff05730de5536ae5",
+      "size": 6801789,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/ADRM Rennabteilung #44.pnt",
+      "sha1": "19639174d94cf49af4db69a81d7adccdfca5ea13",
+      "size": 43962589,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/ADRM Rennabteilung #49.pnt",
+      "sha1": "193e36bf5f624216210907ef4bc08585e968ad09",
+      "size": 29672286,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/ADRM Rennabteilung #66.pnt",
+      "sha1": "e5f45b68c15da096f8d3862d0802258a1ac0977b",
+      "size": 29672741,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/ADRM Rennabteilung #7.pnt",
+      "sha1": "ae87a698caa88e25f397de243cb7f3c3337c8e23",
+      "size": 28968379,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/IDM DWI #23.pnt",
+      "sha1": "8cecd12f9cda1c18a495e31536d8dd0b10ea1da4",
+      "size": 32904306,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/IDM2 ASRIL #28.pnt",
+      "sha1": "209fc8bc29f9ebb0db1d689912c211ecf515639b",
+      "size": 3617340,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/IDM2 BELLREINARD.pnt",
+      "sha1": "18cd511fe777094ea05401a2d02b7fbe1cc71348",
+      "size": 21142758,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/IDM2 FHALOPY #33.pnt",
+      "sha1": "8d5cc88cbf9f3da263c806f4778b03ef2d2c0470",
+      "size": 3626078,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/IDM2 FIRSTIAN.pnt",
+      "sha1": "28b83aa6bc389ad170f75355d118195d565321b9",
+      "size": 21110661,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/IDM2 KACANGREBUS.pnt",
+      "sha1": "fa35d23870594166b13be54e5b1b7f45a119cc27",
+      "size": 20497602,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/Idemitsu Honda Asia #86.pnt",
+      "sha1": "5a1ead644bda08c73bd35ba5eeb3e6109bb5363b",
+      "size": 11267127,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/Marc VDS #92.pnt",
+      "sha1": "0cdabcca4092680babb3835a3ef244ab6514c493",
+      "size": 7202818,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/Mario Aji 2026.pnt",
+      "sha1": "a1159b0296264faddf36a88d3ec2868709cc413d",
+      "size": 10377947,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/Red Bull KTM Ajo #24.pnt",
+      "sha1": "f6710cc0464eaa59fa79c8a121c74034c7ac232c",
+      "size": 10891465,
+      "type": "optional_livery"
+    },
+    {
+      "path": "bikes/IDM2_Kalex/paints/Red Bull KTM Ajo #88.pnt",
+      "sha1": "9e631e64393c58647a853e4500198df9690dd015",
+      "size": 10925499,
+      "type": "optional_livery"
+    },
     {
       "path": "bikes/IDM2_Kalex/paints/ferozz.pnt",
       "sha1": "c8791a87ca482c8dcc3f9b181e196e13d7b7baa4",
       "size": 10954322,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/helmets/AGV Pista GP RR 2026/paints/black.pnt",
+      "sha1": "bca67b9eea3f55e47ab9d58a82d3bc587cafa0ad",
+      "size": 11252904,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/helmets/ARAI RX-7 GP RACING 2021/paints/Braiden Elliott 2 '23.pnt",
+      "sha1": "264501d4c0f8368ae0608018b17824f9b7585483",
+      "size": 9784228,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/helmets/Alpinestars Supertech R10/paints/#24 AhyaAL.pnt",
+      "sha1": "cbb90c82dc3571e5b91fbda8ab15a261f1b0d7c4",
+      "size": 16986094,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/helmets/Arai RX-7V Racing 2021/paints/DR DOOM special #23.pnt",
+      "sha1": "52506177db83ab0ff297708290089f8442ec7495",
+      "size": 8552684,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/helmets/Arai RX-7X Racing/paints/RX-7X_ONFIRE #33.pnt",
+      "sha1": "cd31a68b5d9e31f7672180a7724f775509bdbd09",
+      "size": 24962971,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/helmets/Shark Aeron GP/paints/DidietXFuera 2025 (Shark).pnt",
+      "sha1": "a637abb49503dfdca4ca67f774fc6d18cad5d54d",
+      "size": 13320569,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/helmets/Shoei X-SPR Pro/paints/#84 IDM2 Cup.pnt",
+      "sha1": "1cb23c5cab1e7449ced44bb3cca3ab19ba7baee2",
+      "size": 11663800,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/riders/Dainese + D Axial 2/paints/Miquel Sinke 2026.pnt",
+      "sha1": "aa765ab5ce1aa01b9f07eac042f57fd27a1ddb59",
+      "size": 17507481,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/riders/Suit 1 + Boots Supertech/paints/Agatino Bivona SpeedUp HP.pnt",
+      "sha1": "799f44e621e3ce834743d536278720840d9ef515",
+      "size": 14415992,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/riders/Suit 1 + Boots Supertech/paints/Moto2 ´26 Asia Honda.pnt",
+      "sha1": "ab62cd4370325aed91257c174764ad1fd8f340a9",
+      "size": 11609468,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/riders/Suit 1 + Boots Supertech/paints/Moto2 ´26 Qj Motor.pnt",
+      "sha1": "d18b49e576770fa30b773989a566bc13c69925ea",
+      "size": 11707062,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/riders/Suit 1 + Boots Supertech/paints/suit dwi.pnt",
+      "sha1": "e9bf82cea96edd7988b801eda91caf2743c38225",
+      "size": 20987583,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/riders/Suit 1 + Boots Supertech/paints/suit fhalopy idm.pnt",
+      "sha1": "d908f0a1e25a4105818837c9df7453601ae700a7",
+      "size": 20972501,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/riders/Suit 2 + Boots Dainese 1/paints/Movistar Team #28.pnt",
+      "sha1": "a1be53f43206feabd15f1d7c0d80a75c09049892",
+      "size": 4834929,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/riders/modern type 1/paints/Movistar Team #23.pnt",
+      "sha1": "bf31a2e05e28b51693e12262f52397af12b522c8",
+      "size": 21199854,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/riders/modern type 1/paints/Red Bull KTM Ajo AL.pnt",
+      "sha1": "3eed37bf7fb905d6549811d039e6d888934bfd8f",
+      "size": 12080742,
+      "type": "optional_livery"
+    },
+    {
+      "path": "rider/riders/modern type 1/paints/Red Bull KTM Ajo AhyaAL.pnt",
+      "sha1": "2a35f24eaa9c728400811ac425cdf1125bf2d140",
+      "size": 12060705,
       "type": "optional_livery"
     }
   ]
